@@ -15,18 +15,6 @@ Supported conversions
 - WAV  <-> FLAC
 - FLAC <-> MP3
 
-Features
---------
-- Drag and drop an audio file onto the window to load it
-- Browse buttons for manual file selection
-- Smart default output format (MP3 -> FLAC, FLAC -> WAV, WAV -> MP3)
-- Overwrite confirmation if output file already exists
-- Swap input/output paths with one click
-- Clear button to reset all fields
-- Progress bar during conversion
-- Remember last used folders
-- Command-line argument: pass a file to pre-fill the input field
-  Example: converter.exe myaudio.mp3
 
 System requirements (for the pre-built executable)
 --------------------------------------------------
